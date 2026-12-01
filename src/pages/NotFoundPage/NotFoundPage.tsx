@@ -5,6 +5,8 @@ function NotFoundPage() {
     return (
         <div>
             <title>Seite nicht gefunden | Zorn Baukran GmbH</title>
+            <meta name="description"
+                  content="Die gewünschte Seite wurde nicht gefunden. Zur Startseite und zu den Angeboten der Zorn Baukran GmbH." />
             <meta name="robots" content="noindex" />
             <Headline1 text="404 – Seite nicht gefunden" subtitle="Die gesuchte Seite existiert nicht (mehr)." />
             <p style={{ textAlign: "center" }}>

@@ -7,6 +7,8 @@ function Datenschutzerklaerung() {
     return (
         <div className="datenschutzerklaerung">
             <title>Datenschutz | Zorn Baukran GmbH</title>
+            <meta name="description"
+                  content="Datenschutzerklärung der Zorn Baukran GmbH mit Informationen zur Verarbeitung personenbezogener Daten und zu Ihren Rechten." />
             <Headline1 text="Datenschutz" subtitle="Erklärung zur Informationspflicht"/>
             <div className="datenschutzerklaerung-container">
                 <section>
@@ -64,7 +66,7 @@ function Datenschutzerklaerung() {
                         </ul>
                         <p>
                             Wenn sie vermuten, dass im Zuge der Verarbeitung Ihrer Daten Verstöße gegen das
-                            Datenschutzrecht passiert sind, so haben Sie die Möglichkeit sich bei uns () oder der Datenschutzbehörde zu
+                            Datenschutzrecht passiert sind, so haben Sie die Möglichkeit sich bei uns oder der Datenschutzbehörde zu
                             beschweren.
                         </p>
                     </div>

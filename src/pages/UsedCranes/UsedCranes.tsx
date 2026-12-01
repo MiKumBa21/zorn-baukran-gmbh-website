@@ -6,6 +6,8 @@ function UsedCranes() {
     return (
         <div>
             <title>Gebrauchte Krane | Zorn Baukran GmbH</title>
+            <meta name="description"
+                  content="Gebrauchte Krane von Zorn Baukran: Entdecken Sie verfügbare Modelle mit technischen Angaben und fragen Sie Preise direkt beim Team an." />
             <Headline1 text='Gebrauchte Krane' subtitle="Zu verkaufen sind:"></Headline1>
 
             {cranesData.usedCranes.map(crane => (

@@ -24,7 +24,7 @@ export function HorizontalCard(props: HorizontalCardProps) {
                             onClick={() => setIsImageOpen(true)}
                             loading="lazy"
                         />) : (<div className="image-placeholder">
-                            <img src="/Images/noPicture.jpg" className="horizontal-card-img" alt="Kein Bild verfügbar"/>
+                            <img src="/Images/noPicture.webp" className="horizontal-card-img" alt="Kein Bild verfügbar"/>
                         </div>)}
                     </div>
 

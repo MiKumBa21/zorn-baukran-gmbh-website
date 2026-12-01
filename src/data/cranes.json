@@ -8,7 +8,7 @@
       "spitzenLast": 1100,
       "hakenhöhe": 20,
       "ausladung": 26,
-      "imgSrc": "/Images/Cranes/ConstCranes/LH26K.jpg",
+      "imgSrc": "/Images/Cranes/ConstCranes/LH26K.webp",
       "dataSheet": "/Datasheets/ConstCranes/LH26K.pdf"
     },
     {
@@ -19,7 +19,7 @@
       "spitzenLast": 1050,
       "hakenhöhe": 21.50,
       "ausladung": 30,
-      "imgSrc": "/Images/Cranes/ConstCranes/E3010.png",
+      "imgSrc": "/Images/Cranes/ConstCranes/E3010.webp",
       "dataSheet": "/Datasheets/ConstCranes/E3010.pdf"
     },
     {
@@ -41,7 +41,7 @@
       "spitzenLast": 1250,
       "hakenhöhe": 22,
       "ausladung": 36,
-      "imgSrc": "/Images/Cranes/ConstCranes/LH45K.png",
+      "imgSrc": "/Images/Cranes/ConstCranes/LH45K.webp",
       "dataSheet": "/Datasheets/ConstCranes/LH45K.pdf"
     },
     {
@@ -52,7 +52,7 @@
       "spitzenLast": 1000,
       "hakenhöhe": 22,
       "ausladung": 38,
-      "imgSrc": "/Images/Cranes/ConstCranes/E3810.jpg",
+      "imgSrc": "/Images/Cranes/ConstCranes/E3810.webp",
       "dataSheet": "/Datasheets/ConstCranes/E3810.pdf"
     },
     {
@@ -107,7 +107,7 @@
       "spitzenLast": 1000,
       "hakenhöhe": 24,
       "ausladung": 45,
-      "imgSrc": "/Images/Cranes/ConstCranes/E4510.JPG",
+      "imgSrc": "/Images/Cranes/ConstCranes/E4510.webp",
       "dataSheet": "/Datasheets/ConstCranes/E4510.pdf"
     },
     {
@@ -118,7 +118,7 @@
       "spitzenLast": 1200,
       "hakenhöhe": 35,
       "ausladung": 45,
-      "imgSrc": "/Images/Cranes/ConstCranes/LH71K.jpg",
+      "imgSrc": "/Images/Cranes/ConstCranes/LH71K.webp",
       "dataSheet": "/Datasheets/ConstCranes/LH71K.pdf"
     },
     {
@@ -129,7 +129,7 @@
       "spitzenLast": 1400,
       "hakenhöhe": 40.50,
       "ausladung": 45,
-      "imgSrc": "/Images/Cranes/ConstCranes/LH81K.png",
+      "imgSrc": "/Images/Cranes/ConstCranes/LH81K.webp",
       "dataSheet": "/Datasheets/ConstCranes/LH81K.pdf"
     },
     {
@@ -140,7 +140,7 @@
       "spitzenLast": 1350,
       "hakenhöhe": 40.50,
       "ausladung": 48,
-      "imgSrc": "/Images/Cranes/ConstCranes/LH81K.1.jpg",
+      "imgSrc": "/Images/Cranes/ConstCranes/LH81K.1.webp",
       "dataSheet": "/Datasheets/ConstCranes/LH81K.1.pdf"
     },
     {
@@ -186,7 +186,7 @@
       "spitzenLast": 750,
       "hakenhöhe": 21,
       "ausladung": 26,
-      "imgSrc": "/Images/Cranes/QuickErectCranes/DS267.png",
+      "imgSrc": "/Images/Cranes/QuickErectCranes/DS267.webp",
       "dataSheet": "/Datasheets/QuickErectCranes/DS267.pdf"
     },
     {
@@ -197,7 +197,7 @@
       "spitzenLast": 850,
       "hakenhöhe": 21.8,
       "ausladung": 27,
-      "imgSrc": "/Images/Cranes/QuickErectCranes/DS278.png",
+      "imgSrc": "/Images/Cranes/QuickErectCranes/DS278.webp",
       "dataSheet": "/Datasheets/QuickErectCranes/DS278.pdf"
     },
     {
@@ -221,7 +221,7 @@
       "spitzenLast": 1500,
       "hakenhöhe": 27,
       "ausladung": 17.7,
-      "imgSrc": "/Images/Cranes/MobilCranes/MK45.png",
+      "imgSrc": "/Images/Cranes/MobilCranes/MK45.webp",
       "dataSheet": "/Datasheets/MobilCranes/MK45.pdf"
     }
   ],
@@ -247,7 +247,7 @@
       "spitzenLast": 1100,
       "hakenhöhe": 20,
       "ausladung": 26,
-      "imgSrc": "/Images/Cranes/ConstCranes/LH26K.jpg",
+      "imgSrc": "/Images/Cranes/ConstCranes/LH26K.webp",
       "dataSheet": "/Datasheets/ConstCranes/LH26K.pdf",
       "beschreibung": "Top gewartet und einsatzbereit",
       "baujahr": "1999"
@@ -260,7 +260,7 @@
       "spitzenLast": 1050,
       "hakenhöhe": 21.5,
       "ausladung": 30,
-      "imgSrc": "/Images/Cranes/ConstCranes/E3010.png",
+      "imgSrc": "/Images/Cranes/ConstCranes/E3010.webp",
       "dataSheet": "/Datasheets/ConstCranes/E3010.pdf",
       "beschreibung": "Top gewartet und einsatzbereit",
       "baujahr": "2016"
@@ -286,7 +286,7 @@
       "spitzenLast": 1250,
       "hakenhöhe": 22,
       "ausladung": 36,
-      "imgSrc": "/Images/Cranes/ConstCranes/LH45K.png",
+      "imgSrc": "/Images/Cranes/ConstCranes/LH45K.webp",
       "dataSheet": "/Datasheets/ConstCranes/LH45K.pdf",
       "beschreibung": "Top gewartet und einsatzbereit, Hub-FU neu",
       "baujahr": "1994"
@@ -299,7 +299,7 @@
       "spitzenLast": 1200,
       "hakenhöhe": 35,
       "ausladung": 45,
-      "imgSrc": "/Images/Cranes/ConstCranes/LH71K.jpg",
+      "imgSrc": "/Images/Cranes/ConstCranes/LH71K.webp",
       "dataSheet": "/Datasheets/ConstCranes/LH71K.pdf",
       "beschreibung": "Top gewartet und einsatzbereit",
       "baujahr": "2007"
@@ -312,7 +312,7 @@
       "spitzenLast": 1400,
       "hakenhöhe": 40.5,
       "ausladung": 45,
-      "imgSrc": "/Images/Cranes/ConstCranes/LH81K.png",
+      "imgSrc": "/Images/Cranes/ConstCranes/LH81K.webp",
       "dataSheet": "/Datasheets/ConstCranes/LH81K.pdf",
       "beschreibung": "Top gewartet und einsatzbereit",
       "baujahr": "Verschiedene Baujahre"

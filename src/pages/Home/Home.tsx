@@ -5,6 +5,9 @@ import {ImageCarousel} from "../../components/Carousel/carousel";
 
 function Home() {
     return (<div>
+            <title>Zorn Baukran GmbH | Baukrane in Ried im Traunkreis</title>
+            <meta name="description"
+                  content="Verkauf, Vermietung, Transport und Montage von Baukranen, Schnellmontagekranen und Mobilkranen. Persönliche Beratung in Ried im Traunkreis."/>
             <div className="HeadContainer">
                 <div className="HeadContent">
                     <BigHeadline text={<>Zorn Baukran <br/> GmbH</>}/>
@@ -14,7 +17,7 @@ function Home() {
                     </div>
                 </div>
                 <div className="HeadImageLayer">
-                    <img src="/Images/PXL_20261027_143801426.jpg" alt="LKW" fetchPriority="high"/>
+                    <img src="/Images/PXL_20261027_143801426.webp" alt="LKW" fetchPriority="high"/>
                 </div>
             </div>
             <div className="ServicesContainer">

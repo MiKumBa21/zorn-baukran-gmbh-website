@@ -6,15 +6,17 @@ function Cranes() {
     return (
         <>
             <title>Krane | Zorn Baukran GmbH</title>
+            <meta name="description"
+                  content="Baukrane, Schnellmontagekrane und Mobilkrane: Entdecken Sie das Kransortiment von Zorn Baukran mit Beratung, Verkauf und Vermietung in Oberösterreich." />
 
                 <Headline1 text={"Krane"}></Headline1>
                 <div className="cranes-container">
 
                     <BigCard link="/Krane/Baukrane" image="/Images/Cranes/ConstCranes/Baukran.svg" title="Baukrane" description=""></BigCard>
 
-                    <BigCard link="/Krane/Schnelleinsatzkran" image="/Images/Cranes/QuickErectCranes/Schnellmontagekran.jpg" title="Schnellmontagekrane" description=""></BigCard>
+                    <BigCard link="/Krane/Schnelleinsatzkran" image="/Images/Cranes/QuickErectCranes/Schnellmontagekran.webp" title="Schnellmontagekrane" description=""></BigCard>
 
-                    <BigCard link="/Krane/Mobilkran" image="/Images/Cranes/MobilCranes/Mobilkran.jpg" title="Mobilkrane" description=""></BigCard>
+                    <BigCard link="/Krane/Mobilkran" image="/Images/Cranes/MobilCranes/Mobilkran.webp" title="Mobilkrane" description=""></BigCard>
                 </div>
 
 

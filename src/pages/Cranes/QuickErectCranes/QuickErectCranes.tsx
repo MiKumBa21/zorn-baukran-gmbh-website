@@ -6,6 +6,8 @@ function QuickErectCranes() {
     return (
         <div>
             <title>Schnellmontagekrane | Zorn Baukran GmbH</title>
+            <meta name="description"
+                  content="Schnellmontagekrane von Zorn Baukran: Modelle, technische Daten und Beratung zu Verkauf und Vermietung in Ried im Traunkreis und Umgebung." />
             <Headline1 text={"Schnellmontagekrane"}></Headline1>
 
             {cranesData.quickErectCranes.map(crane => (

@@ -8,7 +8,7 @@ function Header() {
         <header className="header-container">
             <div className="header-inner">
                 <Link to="/" className="header-logo-link">
-                    <img src='/Images/Logo/logo_gelb.jpg' alt="Zorn Baukran Logo" className="header-logo" />
+                    <img src='/Images/Logo/logo_gelb.webp' alt="Zorn Baukran Logo" className="header-logo" />
                 </Link>
                 <NavBar />
             </div>

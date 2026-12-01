@@ -6,6 +6,8 @@ function ConstCranes() {
     return (
         <div>
             <title>Baukrane | Zorn Baukran GmbH</title>
+            <meta name="description"
+                  content="Baukrane von Zorn Baukran: Modelle, technische Datenblätter und Beratung zu Verkauf und Vermietung in Ried im Traunkreis und Umgebung." />
             <Headline1 text='Baukrane'/>
 
             {cranesData.constCranes.map(crane => (

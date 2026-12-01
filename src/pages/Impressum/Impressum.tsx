@@ -5,6 +5,8 @@ function Impressum() {
     return (
         <div className="impressum">
             <title>Impressum | Zorn Baukran GmbH</title>
+            <meta name="description"
+                  content="Impressum der Zorn Baukran GmbH mit Unternehmensangaben und Kontaktinformationen." />
             <Headline1 text="Impressum"/>
             <div className="impressum-container">
                 <div>

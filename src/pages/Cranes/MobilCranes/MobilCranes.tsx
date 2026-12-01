@@ -6,6 +6,8 @@ function MobilCranes() {
     return (
         <div>
             <title>Mobilkrane | Zorn Baukran GmbH</title>
+            <meta name="description"
+                  content="Mobilkrane bei Zorn Baukran: Entdecken Sie Modelle und technische Datenblätter. Beratung zu Kauf und Vermietung in Ried im Traunkreis." />
             <Headline1 text='Mobilkrane'></Headline1>
 
             {cranesData.mobilCranes.map(crane => (
