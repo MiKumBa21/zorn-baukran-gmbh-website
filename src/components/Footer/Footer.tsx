@@ -12,8 +12,8 @@ function Footer() {
                     {company.zip + " " + company.city}
                 </div>
                 <div>
-                    Tel.: <a href={"tel:" + company.phone} >+43 664 3336271</a><br/>
-                    E-Mail: <a href={"mailto:" + company.email} >karl.zorn@aon.at</a>
+                    Tel.: <a href={"tel:" + company.phone} >{company.phone}</a><br/>
+                    E-Mail: <a href={"mailto:" + company.email} >{company.email}</a>
                 </div>
 
                 <nav aria-label="Rechtliches">
