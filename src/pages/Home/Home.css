@@ -96,13 +96,15 @@
 /* Services Section */
 
 .ServicesContainer {
-    margin: 0 5rem;
+    width: min(90%, 75rem);
+    margin: 0 auto;
     border-radius: var(--radius);
 }
 
 .ServicesListWrap {
-    margin: 0 6rem;
+    margin: 0;
     padding: 0 1rem;
+    box-sizing: border-box;
 }
 
 .ServicesList {
@@ -132,10 +134,6 @@
 }
 
 @media (max-width: 1080px) {
-    .ServicesListWrap {
-        margin: 0 2rem;
-    }
-
     .ServicesList {
         column-gap: 2rem;
     }
@@ -144,11 +142,6 @@
 @media (max-width: 768px) {
     .ServicesContainer {
         padding: 1rem 0 2rem;
-    }
-
-    .ServicesListWrap {
-        margin: 0 1rem;
-        padding: 0;
     }
 
     .ServicesList {
