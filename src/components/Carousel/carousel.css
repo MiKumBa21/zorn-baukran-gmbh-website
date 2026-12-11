@@ -18,7 +18,25 @@
 }
 
 .carousel-slide { display: none; height: 100%; object-fit: cover; margin: auto}
-.carousel-slide.active { display: block; animation: fadeIn 0.6s ease; }
+.carousel-slide.active { display: block; animation: fadeIn 0.6s ease; cursor: zoom-in; }
+
+.carousel-lightbox-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    cursor: zoom-out;
+}
+
+.carousel-lightbox-img {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+    border-radius: var(--radius);
+}
 
 @keyframes fadeIn {
     from { opacity: 0; transform: scale(0.99); }

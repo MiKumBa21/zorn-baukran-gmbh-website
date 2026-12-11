@@ -1,7 +1,7 @@
 import "./card.css";
 import {DownloadButton} from '../Button/Button';
 import {Link} from "react-router-dom";
-import {useState} from "react";
+import {useEffect, useState} from "react";
 import type {Crane} from "../../types/crane.ts";
 
 interface HorizontalCardProps extends Crane {
@@ -11,6 +11,20 @@ interface HorizontalCardProps extends Crane {
 export function HorizontalCard(props: HorizontalCardProps) {
     const showUsedCraneOptions = props.showUsedCraneOptions ?? false;
     const [isImageOpen, setIsImageOpen] = useState(false);
+
+    useEffect(() => {
+        if (!isImageOpen) return;
+
+        const handleKeyDown = (event: KeyboardEvent) => {
+            if (event.key === "Escape") {
+                event.preventDefault();
+                setIsImageOpen(false);
+            }
+        };
+
+        window.addEventListener("keydown", handleKeyDown);
+        return () => window.removeEventListener("keydown", handleKeyDown);
+    }, [isImageOpen]);
 
     return (
         <div>

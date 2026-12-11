@@ -19,17 +19,38 @@ const carouselImages = Object.entries(modules)
 export function ImageCarousel() {
     const [index, setIndex] = useState(0);
     const [paused, setPaused] = useState(false);
+    const [isImageOpen, setIsImageOpen] = useState(false);
     const count = carouselImages.length;
 
     const prev = useCallback(() => setIndex((i) => (i - 1 + count) % count), [count]);
     const next = useCallback(() => setIndex((i) => (i + 1) % count), [count]);
 
     useEffect(() => {
-        if (paused || count < 2) return;
+        if (paused || isImageOpen || count < 2) return;
         if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
         const timer = setTimeout(next, INTERVAL_MS);
         return () => clearTimeout(timer);
-    }, [index, paused, next, count]);
+    }, [index, paused, isImageOpen, next, count]);
+
+    useEffect(() => {
+        if (!isImageOpen) return;
+
+        const handleKeyDown = (event: KeyboardEvent) => {
+            if (event.key === "Escape") {
+                event.preventDefault();
+                setIsImageOpen(false);
+            } else if (event.key === "ArrowLeft") {
+                event.preventDefault();
+                prev();
+            } else if (event.key === "ArrowRight") {
+                event.preventDefault();
+                next();
+            }
+        };
+
+        window.addEventListener("keydown", handleKeyDown);
+        return () => window.removeEventListener("keydown", handleKeyDown);
+    }, [isImageOpen, prev, next]);
 
     if (count === 0) return null;
 
@@ -56,6 +77,16 @@ export function ImageCarousel() {
                         className={i === index ? "carousel-slide active" : "carousel-slide"}
                         loading={i === 0 ? "eager" : "lazy"}
                         aria-hidden={i !== index}
+                        role="button"
+                        tabIndex={i === index ? 0 : -1}
+                        aria-label={`Bild vergrößern: ${image.alt}`}
+                        onClick={() => i === index && setIsImageOpen(true)}
+                        onKeyDown={(event) => {
+                            if (i === index && (event.key === "Enter" || event.key === " ")) {
+                                event.preventDefault();
+                                setIsImageOpen(true);
+                            }
+                        }}
                     />
                 ))}
 
@@ -76,6 +107,23 @@ export function ImageCarousel() {
                     ))}
                 </div>
             </div>
+
+            {isImageOpen && (
+                <div
+                    className="carousel-lightbox-overlay"
+                    role="dialog"
+                    aria-modal="true"
+                    aria-label="Vergrößertes Bild"
+                    onClick={() => setIsImageOpen(false)}
+                >
+                    <img
+                        src={carouselImages[index].src}
+                        className="carousel-lightbox-img"
+                        alt={carouselImages[index].alt}
+                    />
+                </div>
+            )}
+
         </section>
     );
 }
