@@ -38,16 +38,7 @@ function Datenschutzerklaerung() {
 
                     <div className="datenschutzerklaerung-card">
                         <h3>Cookies</h3>
-                        <p>
-                            Unsere Website verwendet so genannte Cookies. Dabei handelt es sich um kleine Textdateien,
-                            die mit Hilfe des Browsers auf Ihrem Endgerät abgelegt werden. Sie richten keinen Schaden an.
-                            Wir nutzen Cookies dazu, unser Angebot nutzerfreundlich zu gestalten. Einige Cookies bleiben auf
-                            Ihrem Endgerät gespeichert, bis Sie diese löschen. Sie ermöglichen es uns, Ihren Browser
-                            beim nächsten Besuch wiederzuerkennen. Wenn Sie dies nicht wünschen, so können Sie Ihren Browser
-                            so einrichten, dass er Sie über das Setzen von Cookies informiert und Sie dies nur im
-                            Einzelfall erlauben. Bei der Deaktivierung von Cookies kann die Funktionalität unserer Website
-                            eingeschränkt sein.
-                        </p>
+                        <p>Unsere Website verwendet keine Cookies zu Analyse- oder Werbezwecken.</p>
                     </div>
 
                     <div className="datenschutzerklaerung-card">
@@ -65,6 +56,10 @@ function Datenschutzerklaerung() {
                             <li>Einschränkung</li>
                         </ul>
                         <p>
+                            Zuständige Aufsichtsbehörde ist die Österreichische Datenschutzbehörde,
+                            Barichgasse 40–42, 1030 Wien, E-Mail: dsb@dsb.gv.at.
+                        </p>
+                        <p>
                             Wenn sie vermuten, dass im Zuge der Verarbeitung Ihrer Daten Verstöße gegen das
                             Datenschutzrecht passiert sind, so haben Sie die Möglichkeit sich bei uns oder der Datenschutzbehörde zu
                             beschweren.
@@ -77,6 +72,32 @@ function Datenschutzerklaerung() {
                             Webseitenbetreiber: {company.name}<br />
                             Telefonnummer: {company.phone} <br />
                             Email: {company.email}
+                        </p>
+                    </div>
+
+                    <div className="datenschutzerklaerung-card">
+                        <h3>Hosting (Cloudflare Pages)</h3>
+                        <p>
+                            Unsere Website wird über Cloudflare Pages bereitgestellt, einen Dienst der
+                            Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, USA.
+                            Beim Aufruf der Website verarbeitet Cloudflare technisch notwendige Daten,
+                            insbesondere Ihre IP-Adresse, Datum und Uhrzeit des Zugriffs, die
+                            aufgerufene Adresse sowie Angaben zu Browser und Betriebssystem.
+                        </p>
+                        <p>
+                            Die Verarbeitung dient der sicheren, schnellen und zuverlässigen
+                            Bereitstellung der Website. Darin liegt unser berechtigtes Interesse
+                            (Art. 6 Abs. 1 lit. f DSGVO). Cloudflare ist für uns als
+                            Auftragsverarbeiter auf Grundlage eines Auftragsverarbeitungsvertrags
+                            (Art. 28 DSGVO) tätig.
+                        </p>
+                        <p>
+                            Dabei können Daten in die USA und andere Drittländer übermittelt werden.
+                            Übermittlungen in die USA stützen sich auf das EU-US Data Privacy Framework
+                            (Art. 45 DSGVO), ergänzend sieht der Vertrag Standardvertragsklauseln vor.
+                            Nähere Informationen finden Sie in der{" "}
+                            <a href="https://www.cloudflare.com/privacypolicy/" target="_blank"
+                               rel="noopener noreferrer">Datenschutzerklärung von Cloudflare</a>.
                         </p>
                     </div>
                 </section>

@@ -49,22 +49,22 @@ export function HorizontalCard(props: HorizontalCardProps) {
                         <div className='horizontal-card-table' aria-hidden="false">
                             <div className='horizontal-card-table-row'>
                                 <div className='horizontal-card-table-cell label'>Ausladung</div>
-                                <div className='horizontal-card-table-cell value'>{props.ausladung}m</div>
+                                <div className='horizontal-card-table-cell value'>{props.ausladung} m</div>
                                 {showUsedCraneOptions && (
                                     <div className='horizontal-card-table-cell value'>Preis auf Anfrage</div>)
                                 }
                             </div>
                             <div className='horizontal-card-table-row'>
                                 <div className='horizontal-card-table-cell label'>Max. Last</div>
-                                <div className='horizontal-card-table-cell value'>{props.maxLast}kg</div>
+                                <div className='horizontal-card-table-cell value'>{props.maxLast} kg</div>
                             </div>
                             <div className='horizontal-card-table-row'>
-                                <div className='horizontal-card-table-cell label'>Hackenhöhe</div>
-                                <div className='horizontal-card-table-cell value'>{props.hakenhöhe}m</div>
+                                <div className='horizontal-card-table-cell label'>Hakenhöhe</div>
+                                <div className='horizontal-card-table-cell value'>{props.hakenhöhe} m</div>
                             </div>
                             <div className='horizontal-card-table-row'>
                                 <div className='horizontal-card-table-cell label'>Spitzenlast</div>
-                                <div className='horizontal-card-table-cell value'>{props.spitzenLast}kg</div>
+                                <div className='horizontal-card-table-cell value'>{props.spitzenLast} kg</div>
                                 <div>{props.dataSheet ? (
                                     <DownloadButton text="Datenblatt" path={props.dataSheet}></DownloadButton>) : (
                                     <div className="datasheet-placeholder">Kein Datenblatt verfügbar</div>)}</div>

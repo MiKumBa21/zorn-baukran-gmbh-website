@@ -26,7 +26,7 @@ function Home() {
                     <ul className="ServicesList">
                         <li>Besichtigung vor Ort</li>
                         <li>Kompetente Beratung bei der Auswahl des entsprechenden Kranes</li>
-                        <li>An-und Abtransport des Baukranes samt Ballast und Zubehör</li>
+                        <li>An- und Abtransport des Baukranes samt Ballast und Zubehör</li>
                         <li>Errichtung des Unterbaues mit eigenem Material</li>
                         <li>Aufstellen des Baukranes</li>
                         <li>Genaue Einschulung in die Bedienung (Fernsteuerung,...)</li>

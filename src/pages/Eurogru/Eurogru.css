@@ -18,10 +18,10 @@
 }
 
 .eurogru-text-container {
-    height: 70vh;
-    width: 100vw;
-    flex-direction: column;
+    min-height: 70vh;
+    width: 100%;
     justify-content: center;
+    align-content: center;
     align-items: center;
     text-align: center;
     gap: 2rem;
@@ -42,9 +42,9 @@
     font-size: 1.3rem;
 }
 
-
 @media (max-width: 768px) {
     .eurogru-text-container {
+        min-height: 0;
         grid-template-columns: 1fr;
         padding: 1rem 8vw;
     }
@@ -52,9 +52,5 @@
     .eurogru-text-container img {
         max-width: 85vw;
         margin-bottom: 20px;
-    }
-
-    .eurogru-container {
-        margin-bottom: 65vw;
     }
 }
