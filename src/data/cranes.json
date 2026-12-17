@@ -34,6 +34,17 @@
       "dataSheet": "/Datasheets/ConstCranes/E3310.pdf"
     },
     {
+      "id": "e3410",
+      "title": "E 3410",
+      "marke": "Eurogru",
+      "maxLast": 4000,
+      "spitzenLast": 1000,
+      "hakenhöhe": 22.50,
+      "ausladung": 34,
+      "imgSrc": null,
+      "dataSheet": "/Datasheets/ConstCranes/E3410.pdf"
+    },
+    {
       "id": "lh45k",
       "title": "LH 45K",
       "marke": "Liebherr",
