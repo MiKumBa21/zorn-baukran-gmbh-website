@@ -1,0 +1,115 @@
+.crane-category-page {
+    padding-bottom: 3rem;
+}
+
+.crane-category-hero,
+.crane-category-models {
+    width: var(--max-width);
+    max-width: 90rem;
+    margin: 2rem auto 0;
+}
+
+.crane-category-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    align-items: center;
+    gap: clamp(2rem, 5vw, 5rem);
+    padding: clamp(1.5rem, 4vw, 4rem);
+    box-sizing: border-box;
+    background: var(--color-beige);
+    border-radius: var(--radius);
+}
+
+.crane-category-hero-copy {
+    max-width: 34rem;
+}
+
+.crane-category-eyebrow {
+    margin: 0 0 0.75rem;
+    color: var(--color-gray);
+    font-size: 0.85rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.crane-category-hero-copy h2,
+.crane-category-section-heading h2 {
+    margin: 0;
+    color: var(--color-black);
+    font-size: clamp(1.8rem, 3.4vw, 3.25rem);
+    line-height: 1.12;
+}
+
+.crane-category-hero-copy > p:not(.crane-category-eyebrow) {
+    margin: 1.25rem 0 1.75rem;
+    color: var(--color-gray);
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+.crane-category-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.85rem 1.2rem;
+    border-radius: var(--radius);
+    background: var(--color-yellow);
+    color: var(--color-black);
+    font-weight: 800;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.crane-category-cta:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}
+
+.crane-category-hero-image {
+    width: 70%;
+    margin: 0 auto;
+}
+
+.crane-category-hero-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-md);
+}
+
+.crane-category-section-heading {
+    margin-bottom: 1.25rem;
+}
+
+.crane-category-section-heading h2 {
+    font-size: clamp(1.6rem, 2.8vw, 2.5rem);
+}
+
+.crane-category-models {
+    scroll-margin-top: 1.5rem;
+}
+
+.crane-category-models .horizontal-card-container {
+    width: 100%;
+    margin: 1.25rem auto;
+}
+
+@media (max-width: 1080px) {
+    .crane-category-hero {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .crane-category-hero-copy {
+        max-width: 42rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .crane-category-hero,
+    .crane-category-models {
+        width: 92vw;
+    }
+}

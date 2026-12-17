@@ -85,6 +85,7 @@
     .nav-list {
         display: none;
         position: absolute;
+        top: calc(100% + -1rem);
         left: 0;
         right: 0;
         flex-direction: column;

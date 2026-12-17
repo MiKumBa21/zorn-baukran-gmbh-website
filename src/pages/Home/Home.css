@@ -80,8 +80,8 @@
 
 @media (max-width: 768px) {
     .HeadContent {
-        padding: 1.5rem 1rem;
-        gap: 1rem;
+        padding: 0.5rem;
+        gap: 0.5rem;
     }
 
     .HeadActions {
