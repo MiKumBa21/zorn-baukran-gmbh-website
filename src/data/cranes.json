@@ -96,7 +96,7 @@
       "spitzenLast": 1000,
       "hakenhöhe": 22,
       "ausladung": 42,
-      "imgSrc": "/Images/Cranes/ConstCranes/E4210.svg",
+      "imgSrc": "/Images/Cranes/ConstCranes/Baukran.webp",
       "dataSheet": "/Datasheets/ConstCranes/E4210.pdf"
     },
     {
@@ -175,7 +175,7 @@
       "spitzenLast": 500,
       "hakenhöhe": 16.2,
       "ausladung": 24,
-      "imgSrc": "/Images/Cranes/QuickErectCranes/DS245V.svg",
+      "imgSrc": "/Images/Cranes/QuickErectCranes/DS245V.webp",
       "dataSheet": "/Datasheets/QuickErectCranes/DS245V.pdf"
     },
     {
@@ -219,7 +219,7 @@
       "spitzenLast": 800,
       "hakenhöhe": 21,
       "ausladung": 31,
-      "imgSrc": "/Images/Cranes/QuickErectCranes/DS318.svg",
+      "imgSrc": "/Images/Cranes/QuickErectCranes/DS318.webp",
       "dataSheet": "/Datasheets/QuickErectCranes/DS318.pdf"
     }
   ],
@@ -245,7 +245,7 @@
       "spitzenLast": 500,
       "hakenhöhe": 16.2,
       "ausladung": 24,
-      "imgSrc": "/Images/Cranes/QuickErectCranes/DS245V.svg",
+      "imgSrc": "/Images/Cranes/QuickErectCranes/DS245V.webp",
       "dataSheet": "/Datasheets/QuickErectCranes/DS245V.pdf",
       "beschreibung": "Top gewartet und einsatzbereit",
       "baujahr": "2022"
